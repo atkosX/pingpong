@@ -1,0 +1,48 @@
+# Rust build artifacts
+/target
+**/target/
+Cargo.lock
+
+# Debug and release builds
+debug/
+release/
+
+# Remove Cargo.lock from gitignore if creating an executable
+# (For libraries, it's typical to ignore Cargo.lock)
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Rust-analyzer
+.rust-analyzer/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS generated files
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Backup files
+*.bak
+*.tmp
+
+# Test coverage
+*.profraw
+*.profdata
+coverage/
+tarpaulin-report.html
+
+# Documentation builds
+/doc
+
+# RLS (Rust Language Server)
+**/*.rs.bk
